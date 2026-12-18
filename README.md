@@ -1,13 +1,12 @@
 # Heart_Disease_Classification
+
 This project uses machine learning to predict heart disease from clinical data. It compares different classification algorithms, examines key predictive features, and explores how classification thresholds affect model performance, particularly the trade-off between precision and recall.
 
 ## Project Overview
 
-This project uses machine learning to predict the presence of heart disease based on clinical and diagnostic information.
+The analysis uses the **UCI Heart Disease dataset**, consisting of 303 patient observations. Several classification algorithms were implemented and evaluated to assess their ability to distinguish between patients with and without heart disease.
 
-The main objective was to explore how different classification algorithms perform on the same dataset, identify the variables that contribute most to prediction, and understand how changing the classification threshold affects model performance.
-
-The analysis was conducted using the **UCI Heart Disease dataset**, which contains information on 303 patients.
+The project also examines the contribution of individual clinical indicators and investigates how adjusting the classification threshold changes the number of correctly identified cases and false positives.
 
 ## Dataset
 
